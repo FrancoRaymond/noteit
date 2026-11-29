@@ -57,7 +57,7 @@ const CreateNote = () => {
             required
             placeholder='Enter your note content'
             type='text' 
-            id='title' 
+            id='content' 
             name='title' 
             value={content} 
             onChange={(e) => setContent(e.target.value)}
