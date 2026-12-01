@@ -6,8 +6,7 @@ import rateLimiter from './middleware/rateLimiter.js'
 import path from 'path'
 import fs from 'node:fs/promises'
 import dns from 'dns'
-import { query } from './config/db.js' // adjust path to your pg pool file
-//  DATABASE_URL=postgresql://postgres:noteit@postgresql@db.lgwqkcplvfcgghjmblpb.supabase.co:5432/postgres
+import { query } from './config/db.js' 
 
 dotenv.config()
 const app = express()
